@@ -1,53 +1,31 @@
-# NOTE: We use Hatch to build wandb, and it respects the *first* .gitignore
-# file it sees. It doesn't consider .gitignore files in subdirectories.
+```
+# Compiled files
+*.class
 
-# Mac file system metadata
-.DS_Store
-
-# Byte-compiled / optimized / DLL files
+# Dependencies
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
+*.pyd
 
-# Distribution / packaging
-dist/
-build/
-*.egg
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Conventional location for Python virtual environments.
-.venv/*
+# Environment
+.env
+.env.local
+*.env.*
 
-# Configuration files
-.python-version
+# Editors
+.vscode/
 .idea/
-# .vscode/
+*.swp
+*.swo
 
-# nox cache
-.nox/
-.nox-wandb/
-
-# Unit test / coverage reports / Linting
-test-results/
-.pytest_cache/
-.hypothesis/
-
-.coverage*
-coverage.xml
-coverage.txt
-cover-results/
-
-mypy-results/
-.mypy_cache/
-
-# Build output in gpu_stats
-gpu_stats/target/
-
-# Outputs of tools/local_wandb_server.py
-tools/local_wandb_server.state.lock
-tools/local_wandb_server.state
-
-# Ignore orjson build artifacts
-wandb/vendor/wandb_orjson/__init__.py
-wandb/vendor/wandb_orjson/__init__.pyi
-wandb/vendor/wandb_orjson/py.typed
-wandb/vendor/wandb_orjson/orjson.so
-wandb/vendor/wandb_orjson/orjson.pyd
+# Build artifacts
+build/
+dist/
+target/
+```
