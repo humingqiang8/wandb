@@ -1,0 +1,41 @@
+<svg width="300" height="400" viewBox="0 0 300 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- 定义渐变 -->
+  <defs>
+    <!-- 顶部椭圆渐变 -->
+    <radialGradient id="topGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#cccccc;stop-opacity:1" />
+    </radialGradient>
+    
+    <!-- 侧面渐变 -->
+    <linearGradient id="sideGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#6699cc;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#99ccff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6699cc;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- 底部椭圆渐变 -->
+    <radialGradient id="bottomGradient" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#999999;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#666666;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  
+  <!-- 圆柱体底部（后半部分，被遮挡） -->
+  <ellipse cx="150" cy="320" rx="80" ry="30" fill="url(#bottomGradient)" opacity="0.6"/>
+  
+  <!-- 圆柱体侧面 -->
+  <rect x="70" y="100" width="160" height="220" fill="url(#sideGradient)" stroke="#4477aa" stroke-width="2"/>
+  
+  <!-- 圆柱体顶部椭圆 -->
+  <ellipse cx="150" cy="100" rx="80" ry="30" fill="url(#topGradient)" stroke="#4477aa" stroke-width="2"/>
+  
+  <!-- 圆柱体底部（前半部分） -->
+  <path d="M 70 320 A 80 30 0 0 0 230 320" fill="none" stroke="#4477aa" stroke-width="2"/>
+  
+  <!-- 高光效果 -->
+  <ellipse cx="150" cy="100" rx="60" ry="20" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.5"/>
+  
+  <!-- 侧面高光 -->
+  <path d="M 90 120 L 90 300" stroke="#ffffff" stroke-width="3" opacity="0.3" stroke-linecap="round"/>
+</svg>
